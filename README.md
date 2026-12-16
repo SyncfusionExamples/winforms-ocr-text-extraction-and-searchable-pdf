@@ -1,6 +1,6 @@
 # Extract Text and Create Searchable PDFs in Windows Forms Using Syncfusion® .NET OCR Library
 
-A lightweight **Windows Forms (.NET Framework 4.8)** sample that demonstrates how to recognize text from scanned documents and images using the **Syncfusion .NET OCR Library**. The application lets users browse a document, perform OCR when needed, display recognized text, validate expected pay stub details, and save a searchable PDF with a JSON validation summary.
+A lightweight **Windows Forms (.NET Framework 4.8)** sample that demonstrates how to recognize text from scanned documents and images using the [Syncfusion .NET OCR Library](https://www.syncfusion.com/document-sdk/net-pdf-library/ocr-process). The application lets users browse a document, perform OCR when needed, display recognized text, validate expected pay stub details, and save a searchable PDF with a JSON validation summary.
 
 ## Application controls
 
