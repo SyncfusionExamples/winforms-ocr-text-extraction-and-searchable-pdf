@@ -460,50 +460,6 @@ namespace OcrWinFormsNetFramework
                     MessageBoxIcon.Error);
             }
         }
-        //    private static void ValidatePayStub(
-        //string extractedText,
-        //Evidence evidence)
-        //    {
-        //        // Normalize whitespace for reliable comparison.
-        //        string normalizedText = Regex.Replace(
-        //            extractedText,
-        //            @"\s+",
-        //            " ").Trim();
-
-        //        evidence.Notes["OcrTextLength"] =
-        //            extractedText.Length.ToString();
-
-        //        evidence.Notes["OcrText"] = normalizedText;
-
-        //        string[] expected =
-        //        {
-        //    "Northwind Example Co",
-        //    "Jane Q. Sample",
-        //    "01 Nov 2026 - 15 Nov 2026",
-        //    "2,500.00"
-        //};
-
-        //        string[] labels =
-        //        {
-        //    "Employer",
-        //    "Employee",
-        //    "PayPeriod",
-        //    "GrossEarnings"
-        //};
-
-        //        for (int i = 0; i < expected.Length; i++)
-        //        {
-        //            bool found = normalizedText.IndexOf(
-        //                expected[i],
-        //                StringComparison.OrdinalIgnoreCase) >= 0;
-
-        //            evidence.Notes[labels[i] + "Found"] =
-        //                expected[i] + " -> " + found;
-        //        }
-        //    }
-
-        // Label-based patterns: they read whatever follows the label, so they work on any pay stub
-        // and are no longer tied to one fixed set of values.
         private const string NextLabel =
             @"(?=\s+(?:Employer|Employee|Pay\s*Period|Pay\s*Date|Gross|Net|Earnings|Deductions|Hours|Rate|YTD)\b|$)";
 
